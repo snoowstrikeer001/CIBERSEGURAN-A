@@ -1,0 +1,117 @@
+# 🔐 Laboratório de Brute Force em Ambiente Controlado
+
+## 📌 Descrição do Projeto
+
+Este projeto demonstra, em ambiente controlado, a simulação de ataques de força bruta utilizando Kali Linux e a ferramenta Medusa contra máquinas propositalmente vulneráveis.
+
+O objetivo é compreender como ataques baseados em tentativa e erro exploram credenciais fracas e, principalmente, como prevenir esse tipo de vulnerabilidade em ambientes corporativos.
+
+Todos os testes foram realizados exclusivamente em laboratório isolado para fins educacionais.
+
+---
+
+## 🖥️ Ambiente Utilizado
+
+- Hypervisor: VirtualBox  
+- Máquina 1: Kali Linux  
+- Máquina 2: Metasploitable 2  
+- Aplicação Web: DVWA  
+- Ferramenta de auditoria: Medusa  
+- Rede: Host-Only (rede interna isolada)
+
+Topologia:
+
+Kali Linux → Metasploitable 2
+
+---
+
+## 🎯 Objetivos do Laboratório
+
+- Compreender ataques de força bruta em diferentes serviços
+- Explorar falhas relacionadas a senhas fracas
+- Simular password spraying
+- Avaliar impacto da ausência de bloqueio de conta
+- Documentar o processo técnico
+- Propor medidas de mitigação
+
+---
+
+## 🧠 Conceitos Aplicados
+
+### Força Bruta
+Método baseado em tentativa e erro para descobrir credenciais válidas.
+
+### Password Spraying
+Uso de uma mesma senha contra vários usuários para evitar bloqueio imediato.
+
+### Automação de Tentativas em Aplicações Web
+Exploração de formulários sem limitação de requisições.
+
+---
+
+## 🔎 Cenários Simulados
+
+### 1️⃣ Serviço FTP
+Simulação de múltiplas tentativas de autenticação em serviço vulnerável.
+
+### 2️⃣ Aplicação Web Vulnerável (DVWA)
+Testes de autenticação em ambiente propositalmente inseguro.
+
+### 3️⃣ SMB
+Simulação de tentativas automatizadas em compartilhamento de rede.
+
+---
+
+## 📊 Resultados Observados
+
+- Senhas simples foram facilmente comprometidas.
+- Ausência de política de bloqueio facilitou o ataque.
+- Falta de MFA aumentou significativamente o risco.
+- Serviços expostos em rede interna também representam ameaça real.
+
+---
+
+## 🛡️ Recomendações de Mitigação
+
+✔ Implementar política de senha forte  
+✔ Ativar bloqueio de conta após múltiplas falhas  
+✔ Implementar MFA  
+✔ Aplicar rate limiting em aplicações web  
+✔ Monitorar logs com SIEM  
+✔ Utilizar CAPTCHA quando aplicável  
+✔ Segmentar redes internas  
+
+---
+
+## 📁 Estrutura do Repositório
+
+- README.md
+- Pasta /wordlists (listas utilizadas no laboratório)
+- Pasta /images (prints organizados)
+- Arquivos adicionais conforme necessário
+
+---
+
+## 📚 Tecnologias Utilizadas
+
+- Kali Linux
+- Metasploitable 2
+- DVWA
+- Medusa
+- VirtualBox
+
+---
+
+## 🎓 Conclusão
+
+Este laboratório reforçou que ataques baseados em credenciais continuam sendo um dos principais vetores de invasão.
+
+Mesmo com avanços como MFA e Inteligência Artificial, senhas fracas e configurações inadequadas ainda representam riscos críticos.
+
+A prática evidenciou a importância de políticas de segurança bem definidas, monitoramento contínuo e conscientização dos usuários.
+
+---
+
+## ⚠️ Aviso Legal
+
+Todos os testes foram realizados exclusivamente em ambiente controlado, com máquinas propositalmente vulneráveis, para fins educacionais.
